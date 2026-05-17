@@ -1,0 +1,15 @@
+/Users/manemkhitaryan/Desktop/OnlineShopManagement/bin/Debug/net10.0/OnlineShopManagement
+/Users/manemkhitaryan/Desktop/OnlineShopManagement/bin/Debug/net10.0/OnlineShopManagement.deps.json
+/Users/manemkhitaryan/Desktop/OnlineShopManagement/bin/Debug/net10.0/OnlineShopManagement.runtimeconfig.json
+/Users/manemkhitaryan/Desktop/OnlineShopManagement/bin/Debug/net10.0/OnlineShopManagement.dll
+/Users/manemkhitaryan/Desktop/OnlineShopManagement/bin/Debug/net10.0/OnlineShopManagement.pdb
+/Users/manemkhitaryan/Desktop/OnlineShopManagement/obj/Debug/net10.0/OnlineShopManagement.GeneratedMSBuildEditorConfig.editorconfig
+/Users/manemkhitaryan/Desktop/OnlineShopManagement/obj/Debug/net10.0/OnlineShopManagement.AssemblyInfoInputs.cache
+/Users/manemkhitaryan/Desktop/OnlineShopManagement/obj/Debug/net10.0/OnlineShopManagement.AssemblyInfo.cs
+/Users/manemkhitaryan/Desktop/OnlineShopManagement/obj/Debug/net10.0/OnlineShopManagement.csproj.CoreCompileInputs.cache
+/Users/manemkhitaryan/Desktop/OnlineShopManagement/obj/Debug/net10.0/OnlineShopManagement.sourcelink.json
+/Users/manemkhitaryan/Desktop/OnlineShopManagement/obj/Debug/net10.0/OnlineShopManagement.dll
+/Users/manemkhitaryan/Desktop/OnlineShopManagement/obj/Debug/net10.0/refint/OnlineShopManagement.dll
+/Users/manemkhitaryan/Desktop/OnlineShopManagement/obj/Debug/net10.0/OnlineShopManagement.pdb
+/Users/manemkhitaryan/Desktop/OnlineShopManagement/obj/Debug/net10.0/OnlineShopManagement.genruntimeconfig.cache
+/Users/manemkhitaryan/Desktop/OnlineShopManagement/obj/Debug/net10.0/ref/OnlineShopManagement.dll
